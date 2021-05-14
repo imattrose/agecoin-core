@@ -7,9 +7,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/imattrose/agecoin-core/graph/model"
+	models1 "github.com/imattrose/agecoin-core/graph/model"
 )
 
-func (r *queryResolver) GetUserInfo(ctx context.Context) (*model.User, error) {
+func (r *queryResolver) GetUserInfo(ctx context.Context) (*models1.User, error) {
 	panic(fmt.Errorf("not implemented"))
 }
